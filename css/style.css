@@ -1,0 +1,83 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    background-color: black;
+    color: white;
+    box-sizing: border-box;
+    font-family: monospace, 'Courier New', Courier;
+}
+.title{
+    text-align: center;
+    padding: 10px;
+    margin: 20px;
+}
+.title h1{
+    text-decoration: underline;
+}
+.intro{
+    margin: 30px auto;
+    width: 600px;
+}
+.intro p{
+    margin: 30px auto;
+    width: 600px;
+    text-align: justify;
+    line-height: 30px;
+}
+.dishes{
+    margin: 30px auto;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dishes ul li a{
+    text-decoration: none;
+}
+.dishes ul li{
+    margin: 10px;
+    padding: 5px;
+}
+.footer #quote{
+    margin: 30px;
+    text-align: center;
+}
+.footer #quote q{
+    color:#E43636;
+}
+.footer{
+    margin: 0px auto;
+    width: 400px;
+    text-align: center;
+}
+.footer a {
+    color: lightskyblue;
+}
+.dish-image{
+    display: flex;
+    width: 400px;
+    margin: 0px auto;
+}
+.image-con{
+    margin: 80px 0px 0px 30px;
+    width: 150px;
+    height: 150px;
+}
+.ingredient-section{
+    margin: 0px;
+    width: 300px;
+}
+.ingredient-section ul{
+    margin: 20px;
+}
+.steps-section{
+    margin: 0px auto;
+    width: 400px;
+}
+.steps-section ol{
+    margin: 20px;
+}
+.steps-section ol li{
+    margin: 10px;
+}
+
